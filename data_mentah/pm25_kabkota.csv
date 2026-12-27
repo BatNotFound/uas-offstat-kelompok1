@@ -1,0 +1,1528 @@
+wilayah,provinsi,tahun,pm25
+Kab. Aceh Barat,Aceh,2017,16.78
+Kab. Aceh Besar,Aceh,2017,14.62
+Kab. Aceh Selatan,Aceh,2017,16.322
+Kab. Aceh Singkil,Aceh,2017,14.108
+Kab. Aceh Tengah,Aceh,2017,16.046
+Kab. Aceh Tenggara,Aceh,2017,13.426
+Kab. Aceh Timur,Aceh,2017,12.892
+Kab. Aceh Utara,Aceh,2017,18.017
+Kab. Bireuen,Aceh,2017,20.831
+Kab. Pidie,Aceh,2017,17.679
+Kab. Simeulue,Aceh,2017,9.917
+Kota Banda Aceh,Aceh,2017,13.644
+Kota Sabang,Aceh,2017,10.977
+Kota Langsa,Aceh,2017,14.318
+Kota Lhokseumawe,Aceh,2017,19.951
+Kab. Gayo Lues,Aceh,2017,12.728
+Kab. Aceh Barat Daya,Aceh,2017,16.879
+Kab. Aceh Jaya,Aceh,2017,14.929
+Kab. Nagan Raya,Aceh,2017,17.512
+Kab. Aceh Tamiang,Aceh,2017,12.5
+Kab. Bener Meriah,Aceh,2017,16.577
+Kab. Pidie Jaya,Aceh,2017,19.827
+Kota Subulussalam,Aceh,2017,15.47
+Kab. Asahan,Sumatera Utara,2017,16.22
+Kab. Dairi,Sumatera Utara,2017,13.633
+Kab. Deli Serdang,Sumatera Utara,2017,22.424
+Kab. Karo,Sumatera Utara,2017,15.302
+Kab. Labuhanbatu,Sumatera Utara,2017,13.955
+Kab. Langkat,Sumatera Utara,2017,16.113
+Kab. Mandailing Natal,Sumatera Utara,2017,13.163
+Kab. Nias,Sumatera Utara,2017,11.307
+Kab. Simalungun,Sumatera Utara,2017,17.576
+Kab. Tapanuli Selatan,Sumatera Utara,2017,14.103
+Kab. Tapanuli Tengah,Sumatera Utara,2017,16.764
+Kab. Tapanuli Utara,Sumatera Utara,2017,14.517
+Kab. Toba Samosir,Sumatera Utara,2017,15.475
+Kota Binjai,Sumatera Utara,2017,23.309
+Kota Medan,Sumatera Utara,2017,31.087
+Kota Pematang Siantar,Sumatera Utara,2017,18.334
+Kota Sibolga,Sumatera Utara,2017,24.244
+Kota Tanjung Balai,Sumatera Utara,2017,15.327
+Kota Tebing Tinggi,Sumatera Utara,2017,21.365
+Kota Padang Sidempuan,Sumatera Utara,2017,14.081
+Kab. Pakpak Bharat,Sumatera Utara,2017,12.933
+Kab. Nias Selatan,Sumatera Utara,2017,10.002
+Kab. Humbang Hasundutan,Sumatera Utara,2017,13.845
+Kab. Serdang Bedagai,Sumatera Utara,2017,20.055
+Kab. Samosir,Sumatera Utara,2017,15.797
+Kab. Batu Bara,Sumatera Utara,2017,16.652
+Kab. Padang Lawas,Sumatera Utara,2017,11.759
+Kab. Padang Lawas Utara,Sumatera Utara,2017,12.542
+Kab. Labuhanbatu Selatan,Sumatera Utara,2017,13.024
+Kab. Labuhanbatu Utara,Sumatera Utara,2017,15.203
+Kab. Nias Utara,Sumatera Utara,2017,10.463
+Kab. Nias Barat,Sumatera Utara,2017,10.972
+Kota Gunungsitoli,Sumatera Utara,2017,10.92
+Kab. Limapuluh Kota,Sumatera Barat,2017,13.965
+Kab. Agam,Sumatera Barat,2017,17.155
+Kab. Kepulauan Mentawai,Sumatera Barat,2017,8.67
+Kab. Padang Pariaman,Sumatera Barat,2017,17.347
+Kab. Pasaman,Sumatera Barat,2017,12.436
+Kab. Pesisir Selatan,Sumatera Barat,2017,16.279
+Kab. Sijunjung,Sumatera Barat,2017,11.793
+Kab. Solok,Sumatera Barat,2017,19.683
+Kab. Tanah Datar,Sumatera Barat,2017,16.415
+Kota Bukit Tinggi,Sumatera Barat,2017,22.359
+Kota Padang Panjang,Sumatera Barat,2017,19.983
+Kota Padang,Sumatera Barat,2017,19.876
+Kota Payakumbuh,Sumatera Barat,2017,14.951
+Kota Sawahlunto,Sumatera Barat,2017,11.806
+Kota Solok,Sumatera Barat,2017,15.854
+Kota Pariaman,Sumatera Barat,2017,20.057
+Kab. Pasaman Barat,Sumatera Barat,2017,13.706
+Kab. Dharmasraya,Sumatera Barat,2017,11.886
+Kab. Solok Selatan,Sumatera Barat,2017,13.541
+Kab. Bengkalis,Riau,2017,10.966
+Kab. Indragiri Hilir,Riau,2017,11.799
+Kab. Indragiri Hulu,Riau,2017,11.458
+Kab. Kampar,Riau,2017,13.261
+Kab. Kuantan Singingi,Riau,2017,12.161
+Kab. Pelalawan,Riau,2017,11.473
+Kab. Rokan Hilir,Riau,2017,10.956
+Kab. Rokan Hulu,Riau,2017,11.396
+Kab. Siak,Riau,2017,11.107
+Kota Dumai,Riau,2017,10.839
+Kota Pekanbaru,Riau,2017,11.584
+Kab. Kepulauan Meranti,Riau,2017,11.509
+Kab. Batanghari,Jambi,2017,14.383
+Kab. Bungo,Jambi,2017,12.865
+Kab. Kerinci,Jambi,2017,16.158
+Kab. Merangin,Jambi,2017,14.115
+Kab. Muaro Jambi,Jambi,2017,15.104
+Kab. Sarolangun,Jambi,2017,14.826
+Kab. Tanjung Jabung Barat,Jambi,2017,13.988
+Kab. Tanjung Jabung Timur,Jambi,2017,13.369
+Kab. Tebo,Jambi,2017,12.905
+Kota Jambi,Jambi,2017,15.967
+Kota Sungai Penuh,Jambi,2017,16.342
+Kab. Lahat,Sumatera Selatan,2017,18.013
+Kab. Musi Banyuasin,Sumatera Selatan,2017,15.888
+Kab. Musi Rawas,Sumatera Selatan,2017,17.673
+Kab. Muara Enim,Sumatera Selatan,2017,17.883
+Kab. Ogan Komering Ilir,Sumatera Selatan,2017,14.349
+Kab. Ogan Komering Ulu,Sumatera Selatan,2017,17.525
+Kota Palembang,Sumatera Selatan,2017,17.97
+Kota Prabumulih,Sumatera Selatan,2017,16.971
+Kota Pagar Alam,Sumatera Selatan,2017,18.877
+Kota Lubuk Linggau,Sumatera Selatan,2017,18.734
+Kab. Banyuasin,Sumatera Selatan,2017,15.857
+Kab. Ogan Ilir,Sumatera Selatan,2017,16.949
+Kab. OKU Timur,Sumatera Selatan,2017,17.067
+Kab. OKU Selatan,Sumatera Selatan,2017,17.057
+Kab. Empat Lawang,Sumatera Selatan,2017,17.793
+Kab. Penukal Abab Lematang Ilir,Sumatera Selatan,2017,17.568
+Kab. Musi Rawas Utara,Sumatera Selatan,2017,16.192
+Kab. Bengkulu Selatan,Bengkulu,2017,15.219
+Kab. Bengkulu Utara,Bengkulu,2017,13.546
+Kab. Rejang Lebong,Bengkulu,2017,19.493
+Kota Bengkulu,Bengkulu,2017,15.36
+Kab. Kaur,Bengkulu,2017,15.295
+Kab. Seluma,Bengkulu,2017,14.777
+Kab. Mukomuko,Bengkulu,2017,12.401
+Kab. Lebong,Bengkulu,2017,16.723
+Kab. Kepahiang,Bengkulu,2017,17.443
+Kab. Bengkulu Tengah,Bengkulu,2017,16.218
+Kab. Lampung Barat,Lampung,2017,18.164
+Kab. Lampung Selatan,Lampung,2017,14.981
+Kab. Lampung Tengah,Lampung,2017,15.074
+Kab. Lampung Utara,Lampung,2017,16.822
+Kab. Lampung Timur,Lampung,2017,13.162
+Kab. Tanggamus,Lampung,2017,15.937
+Kab. Tulang Bawang,Lampung,2017,13.503
+Kab. Way Kanan,Lampung,2017,16.903
+Kota Bandar Lampung,Lampung,2017,15.165
+Kota Metro,Lampung,2017,14.954
+Kab. Pesawaran,Lampung,2017,15.951
+Kab. Pringsewu,Lampung,2017,15.397
+Kab. Mesuji,Lampung,2017,13.576
+Kab. Tulang Bawang Barat,Lampung,2017,15.098
+Kab. Pesisir Barat,Lampung,2017,13.488
+Provinsi DKI Jakarta,DKI Jakarta,2017,28.656
+Kab. Bandung,Jawa Barat,2017,13.455
+Kab. Bekasi,Jawa Barat,2017,26.273
+Kab. Bogor,Jawa Barat,2017,22.382
+Kab. Ciamis,Jawa Barat,2017,16.554
+Kab. Cianjur,Jawa Barat,2017,16.633
+Kab. Cirebon,Jawa Barat,2017,20.178
+Kab. Garut,Jawa Barat,2017,15.492
+Kab. Indramayu,Jawa Barat,2017,20.632
+Kab. Karawang,Jawa Barat,2017,25.44
+Kab. Kuningan,Jawa Barat,2017,18.834
+Kab. Majalengka,Jawa Barat,2017,19.704
+Kab. Purwakarta,Jawa Barat,2017,23.41
+Kab. Subang,Jawa Barat,2017,23.426
+Kab. Sukabumi,Jawa Barat,2017,16.715
+Kab. Sumedang,Jawa Barat,2017,17.937
+Kab. Tasikmalaya,Jawa Barat,2017,14.338
+Kota Bandung,Jawa Barat,2017,19.932
+Kota Bekasi,Jawa Barat,2017,28.467
+Kota Bogor,Jawa Barat,2017,25.045
+Kota Cirebon,Jawa Barat,2017,17.976
+Kota Depok,Jawa Barat,2017,27.652
+Kota Sukabumi,Jawa Barat,2017,20.349
+Kota Tasikmalaya,Jawa Barat,2017,15.056
+Kota Cimahi,Jawa Barat,2017,17.854
+Kota Banjar,Jawa Barat,2017,16.211
+Kab. Bandung Barat,Jawa Barat,2017,14.622
+Kab. Pangandaran,Jawa Barat,2017,12.678
+Kab. Banjarnegara,Jawa Tengah,2017,19.003
+Kab. Banyumas,Jawa Tengah,2017,15.449
+Kab. Batang,Jawa Tengah,2017,20.818
+Kab. Blora,Jawa Tengah,2017,19.636
+Kab. Boyolali,Jawa Tengah,2017,18.766
+Kab. Brebes,Jawa Tengah,2017,19.732
+Kab. Cilacap,Jawa Tengah,2017,14.635
+Kab. Demak,Jawa Tengah,2017,21.338
+Kab. Grobogan,Jawa Tengah,2017,21.095
+Kab. Jepara,Jawa Tengah,2017,17.572
+Kab. Karanganyar,Jawa Tengah,2017,19.41
+Kab. Kebumen,Jawa Tengah,2017,13.602
+Kab. Kendal,Jawa Tengah,2017,20.835
+Kab. Klaten,Jawa Tengah,2017,15.945
+Kab. Kudus,Jawa Tengah,2017,20.387
+Kab. Magelang,Jawa Tengah,2017,18.661
+Kab. Pati,Jawa Tengah,2017,18.528
+Kab. Pekalongan,Jawa Tengah,2017,20.912
+Kab. Pemalang,Jawa Tengah,2017,20.285
+Kab. Purbalingga,Jawa Tengah,2017,18.116
+Kab. Purworejo,Jawa Tengah,2017,15.019
+Kab. Rembang,Jawa Tengah,2017,17.617
+Kab. Semarang,Jawa Tengah,2017,19.558
+Kab. Sragen,Jawa Tengah,2017,20.704
+Kab. Sukoharjo,Jawa Tengah,2017,17.022
+Kab. Tegal,Jawa Tengah,2017,20.562
+Kab. Temanggung,Jawa Tengah,2017,20.234
+Kab. Wonogiri,Jawa Tengah,2017,13.946
+Kab. Wonosobo,Jawa Tengah,2017,19.005
+Kota Magelang,Jawa Tengah,2017,18.672
+Kota Pekalongan,Jawa Tengah,2017,21.567
+Kota Salatiga,Jawa Tengah,2017,18.699
+Kota Semarang,Jawa Tengah,2017,21.301
+Kota Surakarta,Jawa Tengah,2017,20.491
+Kota Tegal,Jawa Tengah,2017,22.745
+Kab. Bantul,DI Yogyakarta,2017,11.648
+Kab. Gunung Kidul,DI Yogyakarta,2017,11.97
+Kab. Kulon Progo,DI Yogyakarta,2017,13.543
+Kab. Sleman,DI Yogyakarta,2017,15.055
+Kota Yogyakarta,DI Yogyakarta,2017,12.244
+Kab. Bangkalan,Jawa Timur,2017,16.068
+Kab. Banyuwangi,Jawa Timur,2017,12.732
+Kab. Blitar,Jawa Timur,2017,13.759
+Kab. Bojonegoro,Jawa Timur,2017,20.004
+Kab. Bondowoso,Jawa Timur,2017,17.849
+Kab. Gresik,Jawa Timur,2017,18.452
+Kab. Jember,Jawa Timur,2017,13.439
+Kab. Jombang,Jawa Timur,2017,22.161
+Kab. Kediri,Jawa Timur,2017,18.801
+Kab. Lamongan,Jawa Timur,2017,18.594
+Kab. Lumajang,Jawa Timur,2017,15.367
+Kab. Madiun,Jawa Timur,2017,19.277
+Kab. Magetan,Jawa Timur,2017,19.102
+Kab. Malang,Jawa Timur,2017,15.788
+Kab. Mojokerto,Jawa Timur,2017,21.851
+Kab. Nganjuk,Jawa Timur,2017,20.447
+Kab. Ngawi,Jawa Timur,2017,20.981
+Kab. Pacitan,Jawa Timur,2017,13.174
+Kab. Pamekasan,Jawa Timur,2017,13.964
+Kab. Pasuruan,Jawa Timur,2017,19.762
+Kab. Ponorogo,Jawa Timur,2017,15.505
+Kab. Probolinggo,Jawa Timur,2017,17.787
+Kab. Sampang,Jawa Timur,2017,14.77
+Kab. Sidoarjo,Jawa Timur,2017,21.696
+Kab. Situbondo,Jawa Timur,2017,14.172
+Kab. Sumenep,Jawa Timur,2017,14.071
+Kab. Trenggalek,Jawa Timur,2017,13.44
+Kab. Tuban,Jawa Timur,2017,18.18
+Kab. Tulungagung,Jawa Timur,2017,13.415
+Kota Blitar,Jawa Timur,2017,13.176
+Kota Kediri,Jawa Timur,2017,17.308
+Kota Madiun,Jawa Timur,2017,19.569
+Kota Malang,Jawa Timur,2017,18.374
+Kota Mojokerto,Jawa Timur,2017,22.622
+Kota Pasuruan,Jawa Timur,2017,18.076
+Kota Probolinggo,Jawa Timur,2017,14.951
+Kota Surabaya,Jawa Timur,2017,22.728
+Kota Batu,Jawa Timur,2017,20.899
+Kab. Bengkayang,Kalimantan Barat,2017,9.155
+Kab. Landak,Kalimantan Barat,2017,9.447
+Kab. Kapuas Hulu,Kalimantan Barat,2017,12.955
+Kab. Ketapang,Kalimantan Barat,2017,12.627
+Kab. Mempawah,Kalimantan Barat,2017,11.372
+Kab. Sambas,Kalimantan Barat,2017,9.081
+Kab. Sanggau,Kalimantan Barat,2017,10.221
+Kab. Sintang,Kalimantan Barat,2017,11.607
+Kota Pontianak,Kalimantan Barat,2017,13.343
+Kota Singkawang,Kalimantan Barat,2017,10.077
+Kab. Sekadau,Kalimantan Barat,2017,10.346
+Kab. Melawi,Kalimantan Barat,2017,12.85
+Kab. Kayong Utara,Kalimantan Barat,2017,12.747
+Kab. Kubu Raya,Kalimantan Barat,2017,11.656
+Kab. Barito Selatan,Kalimantan Tengah,2017,10.791
+Kab. Barito Utara,Kalimantan Tengah,2017,10.468
+Kab. Kapuas,Kalimantan Tengah,2017,10.02
+Kab. Kotawaringin Barat,Kalimantan Tengah,2017,11.769
+Kab. Kotawaringin Timur,Kalimantan Tengah,2017,8.773
+Kota Palangkaraya,Kalimantan Tengah,2017,9.313
+Kab. Katingan,Kalimantan Tengah,2017,9.04
+Kab. Seruyan,Kalimantan Tengah,2017,10.778
+Kab. Sukamara,Kalimantan Tengah,2017,12.917
+Kab. Lamandau,Kalimantan Tengah,2017,11.45
+Kab. Gunung Mas,Kalimantan Tengah,2017,9.392
+Kab. Pulang Pisau,Kalimantan Tengah,2017,9.782
+Kab. Murung Raya,Kalimantan Tengah,2017,13.488
+Kab. Barito Timur,Kalimantan Tengah,2017,10.126
+Kab. Banjar,Kalimantan Selatan,2017,10.285
+Kab. Barito Kuala,Kalimantan Selatan,2017,10.989
+Kab. Hulu Sungai Selatan,Kalimantan Selatan,2017,11.823
+Kab. Hulu Sungai Tengah,Kalimantan Selatan,2017,11.442
+Kab. Hulu Sungai Utara,Kalimantan Selatan,2017,13.619
+Kab. Kotabaru,Kalimantan Selatan,2017,9.334
+Kab. Tabalong,Kalimantan Selatan,2017,9.614
+Kab. Tanah Laut,Kalimantan Selatan,2017,11.38
+Kab. Tapin,Kalimantan Selatan,2017,10.864
+Kota Banjarbaru,Kalimantan Selatan,2017,10.639
+Kota Banjarmasin,Kalimantan Selatan,2017,12.198
+Kab. Balangan,Kalimantan Selatan,2017,10.017
+Kab. Tanah Bumbu,Kalimantan Selatan,2017,9.539
+Kab. Berau,Kalimantan Timur,2017,13.219
+Kab. Kutai Kartanegara,Kalimantan Timur,2017,15.858
+Kab. Kutai Barat,Kalimantan Timur,2017,13.333
+Kab. Kutai Timur,Kalimantan Timur,2017,14.741
+Kab. Paser,Kalimantan Timur,2017,10.267
+Kota Balikpapan,Kalimantan Timur,2017,11.985
+Kota Bontang,Kalimantan Timur,2017,12.923
+Kota Samarinda,Kalimantan Timur,2017,15.009
+Kab. Penajam Paser Utara,Kalimantan Timur,2017,11.993
+Kab. Mahakam Ulu,Kalimantan Timur,2017,16.095
+Kab. Bolaang Mongondow,Sulawesi Utara,2017,13.241
+Kab. Minahasa,Sulawesi Utara,2017,13.188
+Kab. Sangihe,Sulawesi Utara,2017,10.934
+Kota Bitung,Sulawesi Utara,2017,11.658
+Kota Manado,Sulawesi Utara,2017,11.776
+Kab. Kepulauan Talaud,Sulawesi Utara,2017,10.838
+Kab. Minahasa Selatan,Sulawesi Utara,2017,12.202
+Kota Tomohon,Sulawesi Utara,2017,14.586
+Kab. Minahasa Utara,Sulawesi Utara,2017,11.42
+Kab. Kep. Siau Tagulandang Biaro,Sulawesi Utara,2017,9.413
+Kota Kotamobagu,Sulawesi Utara,2017,13.046
+Kab. Bolaang Mongondow Utara,Sulawesi Utara,2017,11.302
+Kab. Minahasa Tenggara,Sulawesi Utara,2017,12.5
+Kab. Bolaang Mongondow Timur,Sulawesi Utara,2017,13.648
+Kab. Bolaang Mongondow Selatan,Sulawesi Utara,2017,13.651
+Kab. Banggai,Sulawesi Tengah,2017,12.713
+Kab. Banggai Kepulauan,Sulawesi Tengah,2017,11.569
+Kab. Buol,Sulawesi Tengah,2017,11.936
+Kab. Toli-Toli,Sulawesi Tengah,2017,12.163
+Kab. Donggala,Sulawesi Tengah,2017,13.907
+Kab. Morowali,Sulawesi Tengah,2017,12.859
+Kab. Poso,Sulawesi Tengah,2017,15.02
+Kota Palu,Sulawesi Tengah,2017,19.379
+Kab. Parigi Moutong,Sulawesi Tengah,2017,14.69
+Kab. Tojo Una Una,Sulawesi Tengah,2017,13.717
+Kab. Sigi,Sulawesi Tengah,2017,17.926
+Kab. Banggai Laut,Sulawesi Tengah,2017,9.57
+Kab. Morowali Utara,Sulawesi Tengah,2017,13.485
+Kab. Bantaeng,Sulawesi Selatan,2017,14.7
+Kab. Barru,Sulawesi Selatan,2017,13.526
+Kab. Bone,Sulawesi Selatan,2017,13.99
+Kab. Bulukumba,Sulawesi Selatan,2017,13.405
+Kab. Enrekang,Sulawesi Selatan,2017,19.751
+Kab. Gowa,Sulawesi Selatan,2017,14.853
+Kab. Jeneponto,Sulawesi Selatan,2017,13.135
+Kab. Luwu,Sulawesi Selatan,2017,19.935
+Kab. Luwu Utara,Sulawesi Selatan,2017,18.02
+Kab. Maros,Sulawesi Selatan,2017,15.02
+Kab. Pangkajene Kepulauan,Sulawesi Selatan,2017,13.903
+Kota Palopo,Sulawesi Selatan,2017,22.021
+Kab. Luwu Timur,Sulawesi Selatan,2017,14.67
+Kab. Pinrang,Sulawesi Selatan,2017,17.968
+Kab. Sinjai,Sulawesi Selatan,2017,14.889
+Kab. Kepulauan Selayar,Sulawesi Selatan,2017,10.951
+Kab. Sidenreng Rappang,Sulawesi Selatan,2017,16.854
+Kab. Soppeng,Sulawesi Selatan,2017,14.763
+Kab. Takalar,Sulawesi Selatan,2017,13.678
+Kab. Tana Toraja,Sulawesi Selatan,2017,21.055
+Kab. Wajo,Sulawesi Selatan,2017,14.608
+Kota Pare-pare,Sulawesi Selatan,2017,13.676
+Kota Makassar,Sulawesi Selatan,2017,15.084
+Kab. Toraja Utara,Sulawesi Selatan,2017,22.151
+Kab. Buton,Sulawesi Tenggara,2017,10.322
+Kab. Konawe,Sulawesi Tenggara,2017,14.399
+Kab. Kolaka,Sulawesi Tenggara,2017,13.655
+Kab. Muna,Sulawesi Tenggara,2017,10.369
+Kota Kendari,Sulawesi Tenggara,2017,12.078
+Kota Bau-bau,Sulawesi Tenggara,2017,10.483
+Kab. Konawe Selatan,Sulawesi Tenggara,2017,11.832
+Kab. Bombana,Sulawesi Tenggara,2017,10.756
+Kab. Wakatobi,Sulawesi Tenggara,2017,8.59
+Kab. Kolaka Utara,Sulawesi Tenggara,2017,14.625
+Kab. Konawe Utara,Sulawesi Tenggara,2017,13.21
+Kab. Buton Utara,Sulawesi Tenggara,2017,9.974
+Kab. Konawe Kepulauan,Sulawesi Tenggara,2017,10.088
+Kab. Kolaka Timur,Sulawesi Tenggara,2017,14.92
+Kab. Muna Barat,Sulawesi Tenggara,2017,10.412
+Kab. Buton Tengah,Sulawesi Tenggara,2017,10.628
+Kab. Buton Selatan,Sulawesi Tenggara,2017,9.503
+Kab. Badung,Bali,2017,12.907
+Kab. Bangli,Bali,2017,16.267
+Kab. Buleleng,Bali,2017,14.081
+Kab. Gianyar,Bali,2017,12.664
+Kab. Jembrana,Bali,2017,12.993
+Kab. Karangasem,Bali,2017,13.009
+Kab. Klungkung,Bali,2017,11.214
+Kab. Tabanan,Bali,2017,14.885
+Kota Denpasar,Bali,2017,11.421
+Kab. Bima,Nusa Tenggara Barat,2017,10.406
+Kab. Dompu,Nusa Tenggara Barat,2017,10.636
+Kab. Lombok Barat,Nusa Tenggara Barat,2017,12.336
+Kab. Lombok Tengah,Nusa Tenggara Barat,2017,11.694
+Kab. Lombok Timur,Nusa Tenggara Barat,2017,13.041
+Kab. Sumbawa,Nusa Tenggara Barat,2017,9.839
+Kota Mataram,Nusa Tenggara Barat,2017,12.778
+Kota Bima,Nusa Tenggara Barat,2017,9.893
+Kab. Sumbawa Barat,Nusa Tenggara Barat,2017,10.013
+Kab. Lombok Utara,Nusa Tenggara Barat,2017,14.328
+Kab. Alor,Nusa Tenggara Timur,2017,10.141
+Kab. Belu,Nusa Tenggara Timur,2017,10.618
+Kab. Ende,Nusa Tenggara Timur,2017,11.071
+Kab. Flores Timur,Nusa Tenggara Timur,2017,10.838
+Kab. Kupang,Nusa Tenggara Timur,2017,10.085
+Kab. Lembata,Nusa Tenggara Timur,2017,10.369
+Kab. Manggarai,Nusa Tenggara Timur,2017,12.134
+Kab. Ngada,Nusa Tenggara Timur,2017,11.472
+Kab. Sikka,Nusa Tenggara Timur,2017,10.49
+Kab. Sumba Barat,Nusa Tenggara Timur,2017,10.268
+Kab. Sumba Timur,Nusa Tenggara Timur,2017,9.327
+Kab. Timor Tengah Selatan,Nusa Tenggara Timur,2017,10.61
+Kab. Timor Tengah Utara,Nusa Tenggara Timur,2017,10.663
+Kota Kupang,Nusa Tenggara Timur,2017,10.315
+Kab. Rote Ndao,Nusa Tenggara Timur,2017,9.33
+Kab. Manggarai Barat,Nusa Tenggara Timur,2017,10.537
+Kab. Nagekeo,Nusa Tenggara Timur,2017,10.694
+Kab. Sumba Barat Daya,Nusa Tenggara Timur,2017,10.035
+Kab. Sumba Tengah,Nusa Tenggara Timur,2017,9.633
+Kab. Manggarai Timur,Nusa Tenggara Timur,2017,12.191
+Kab. Sabu Raijua,Nusa Tenggara Timur,2017,9.161
+Kab. Malaka,Nusa Tenggara Timur,2017,10.098
+Kab. Kepulauan Tanimbar,Maluku,2017,7.333
+Kab. Maluku Tengah,Maluku,2017,11.515
+Kab. Maluku Tenggara,Maluku,2017,8.284
+Kab. Buru,Maluku,2017,11.206
+Kota Ambon,Maluku,2017,9.768
+Kab. Seram Bagian Barat,Maluku,2017,10.727
+Kab. Seram Bagian Timur,Maluku,2017,10.517
+Kab. Kepulauan Aru,Maluku,2017,8.471
+Kota Tual,Maluku,2017,7.784
+Kab. Maluku Barat Daya,Maluku,2017,8.664
+Kab. Buru Selatan,Maluku,2017,11.293
+Kab. Biak Numfor,Papua,2017,9.62
+Kab. Jayapura,Papua,2017,13.823
+Kab. Jayawijaya,Papua,2017,17.368
+Kab. Merauke,Papua,2017,10.597
+Kab. Mimika,Papua,2017,11.297
+Kab. Nabire,Papua,2017,12.163
+Kab. Paniai,Papua,2017,14.803
+Kab. Puncak Jaya,Papua,2017,14.507
+Kab. Kepulauan Yapen,Papua,2017,10.709
+Kota Jayapura,Papua,2017,12.294
+Kab. Sarmi,Papua,2017,13.076
+Kab. Keerom,Papua,2017,15.096
+Kab. Yahukimo,Papua,2017,15.608
+Kab. Pegunungan Bintang,Papua,2017,16.142
+Kab. Tolikara,Papua,2017,16.286
+Kab. Boven Digoel,Papua,2017,13.929
+Kab. Mappi,Papua,2017,12.806
+Kab. Asmat,Papua,2017,11.734
+Kab. Waropen,Papua,2017,12.298
+Kab. Supiori,Papua,2017,9.506
+Kab. Mamberamo Raya,Papua,2017,13.61
+Kab. Mamberamo Tengah,Papua,2017,17.064
+Kab. Yalimo,Papua,2017,17.564
+Kab. Lanny Jaya,Papua,2017,16.587
+Kab. Nduga,Papua,2017,13.471
+Kab. Dogiyai,Papua,2017,12.987
+Kab. Puncak,Papua,2017,14.266
+Kab. Intan Jaya,Papua,2017,14.335
+Kab. Deiyai,Papua,2017,13.528
+Kab. Halmahera Tengah,Maluku Utara,2017,11.279
+Kota Ternate,Maluku Utara,2017,10.533
+Kab. Halmahera Barat,Maluku Utara,2017,12.096
+Kab. Halmahera Timur,Maluku Utara,2017,12.56
+Kab. Halmahera Selatan,Maluku Utara,2017,11.313
+Kab. Halmahera Utara,Maluku Utara,2017,12.154
+Kab. Kepulauan Sula,Maluku Utara,2017,9.994
+Kota Tidore Kepulauan,Maluku Utara,2017,12.056
+Kab. Pulau Morotai,Maluku Utara,2017,11.42
+Kab. Pulau Taliabu,Maluku Utara,2017,11.2
+Kab. Lebak,Banten,2017,18.814
+Kab. Pandeglang,Banten,2017,14.863
+Kab. Serang,Banten,2017,21.39
+Kab. Tangerang,Banten,2017,23.871
+Kota Cilegon,Banten,2017,19.94
+Kota Tangerang,Banten,2017,25.734
+Kota Serang,Banten,2017,21.467
+Kota Tangerang Selatan,Banten,2017,26.854
+Kab. Bangka,Bangka Belitung,2017,14.658
+Kab. Belitung,Bangka Belitung,2017,14.818
+Kota Pangkal Pinang,Bangka Belitung,2017,15.092
+Kab. Bangka Selatan,Bangka Belitung,2017,14.611
+Kab. Bangka Tengah,Bangka Belitung,2017,14.659
+Kab. Bangka Barat,Bangka Belitung,2017,14.062
+Kab. Belitung Timur,Bangka Belitung,2017,14.653
+Kab. Boalemo,Gorontalo,2017,11.174
+Kab. Gorontalo,Gorontalo,2017,11.109
+Kota Gorontalo,Gorontalo,2017,12.25
+Kab. Pohuwato,Gorontalo,2017,12.34
+Kab. Bone Bolango,Gorontalo,2017,12.35
+Kab. Gorontalo Utara,Gorontalo,2017,11.004
+Kab. Natuna,Kepulauan Riau,2017,15.143
+Kab. Kepulauan Anambas,Kepulauan Riau,2017,14.311
+Kab. Karimun,Kepulauan Riau,2017,11.33
+Kota Batam,Kepulauan Riau,2017,12.956
+Kota Tanjung Pinang,Kepulauan Riau,2017,13.212
+Kab. Lingga,Kepulauan Riau,2017,13.466
+Kab. Bintan,Kepulauan Riau,2017,13.143
+Kab. Fak Fak,Papua Barat,2017,11.295
+Kab. Manokwari,Papua Barat,2017,10.783
+Kab. Sorong,Papua Barat,2017,11.548
+Kota Sorong,Papua Barat,2017,11.26
+Kab. Raja Ampat,Papua Barat,2017,10.63
+Kab. Sorong Selatan,Papua Barat,2017,11.603
+Kab. Teluk Bintuni,Papua Barat,2017,12.422
+Kab. Teluk Wondama,Papua Barat,2017,11.29
+Kab. Kaimana,Papua Barat,2017,11.239
+Kab. Maybrat,Papua Barat,2017,12.941
+Kab. Tambrauw,Papua Barat,2017,12.375
+Kab. Manokwari Selatan,Papua Barat,2017,11.497
+Kab. Pegunungan Arfak,Papua Barat,2017,11.965
+Kab. Majene,Sulawesi Barat,2017,14.111
+Kab. Mamuju,Sulawesi Barat,2017,15.505
+Kab. Polewali Mandar,Sulawesi Barat,2017,15.551
+Kab. Mamasa,Sulawesi Barat,2017,18.094
+Kab. Pasangkayu,Sulawesi Barat,2017,13.31
+Kab. Mamuju Tengah,Sulawesi Barat,2017,13.538
+Kab. Bulungan,Kalimantan Utara,2017,11.123
+Kab. Malinau,Kalimantan Utara,2017,13.554
+Kab. Nunukan,Kalimantan Utara,2017,10.735
+Kota Tarakan,Kalimantan Utara,2017,10.831
+Kab. Tana Tidung,Kalimantan Utara,2017,9.488
+Kab. Aceh Barat,Aceh,2018,14.763
+Kab. Aceh Besar,Aceh,2018,13.717
+Kab. Aceh Selatan,Aceh,2018,16.936
+Kab. Aceh Singkil,Aceh,2018,19.803
+Kab. Aceh Tengah,Aceh,2018,13.475
+Kab. Aceh Tenggara,Aceh,2018,13.465
+Kab. Aceh Timur,Aceh,2018,13.944
+Kab. Aceh Utara,Aceh,2018,15.843
+Kab. Bireuen,Aceh,2018,15.744
+Kab. Pidie,Aceh,2018,13.838
+Kab. Simeulue,Aceh,2018,13.916
+Kota Banda Aceh,Aceh,2018,15.949
+Kota Sabang,Aceh,2018,13.368
+Kota Langsa,Aceh,2018,15.033
+Kota Lhokseumawe,Aceh,2018,16.75
+Kab. Gayo Lues,Aceh,2018,13.712
+Kab. Aceh Barat Daya,Aceh,2018,17.419
+Kab. Aceh Jaya,Aceh,2018,12.771
+Kab. Nagan Raya,Aceh,2018,17.072
+Kab. Aceh Tamiang,Aceh,2018,15.002
+Kab. Bener Meriah,Aceh,2018,14.064
+Kab. Pidie Jaya,Aceh,2018,14.894
+Kota Subulussalam,Aceh,2018,14.673
+Kab. Asahan,Sumatera Utara,2018,16.007
+Kab. Dairi,Sumatera Utara,2018,12.449
+Kab. Deli Serdang,Sumatera Utara,2018,23.91
+Kab. Karo,Sumatera Utara,2018,14.402
+Kab. Labuhanbatu,Sumatera Utara,2018,16.575
+Kab. Langkat,Sumatera Utara,2018,17.865
+Kab. Mandailing Natal,Sumatera Utara,2018,13.179
+Kab. Nias,Sumatera Utara,2018,16.615
+Kab. Simalungun,Sumatera Utara,2018,16.254
+Kab. Tapanuli Selatan,Sumatera Utara,2018,14.276
+Kab. Tapanuli Tengah,Sumatera Utara,2018,16.156
+Kab. Tapanuli Utara,Sumatera Utara,2018,13.811
+Kab. Toba Samosir,Sumatera Utara,2018,14.382
+Kota Binjai,Sumatera Utara,2018,25.783
+Kota Medan,Sumatera Utara,2018,39.738
+Kota Pematang Siantar,Sumatera Utara,2018,18.402
+Kota Sibolga,Sumatera Utara,2018,16.709
+Kota Tanjung Balai,Sumatera Utara,2018,16.054
+Kota Tebing Tinggi,Sumatera Utara,2018,20.867
+Kota Padang Sidempuan,Sumatera Utara,2018,14.926
+Kab. Pakpak Bharat,Sumatera Utara,2018,14.529
+Kab. Nias Selatan,Sumatera Utara,2018,15.932
+Kab. Humbang Hasundutan,Sumatera Utara,2018,13.931
+Kab. Serdang Bedagai,Sumatera Utara,2018,20.508
+Kab. Samosir,Sumatera Utara,2018,13.056
+Kab. Batu Bara,Sumatera Utara,2018,17.581
+Kab. Padang Lawas,Sumatera Utara,2018,12.198
+Kab. Padang Lawas Utara,Sumatera Utara,2018,13.789
+Kab. Labuhanbatu Selatan,Sumatera Utara,2018,14.811
+Kab. Labuhanbatu Utara,Sumatera Utara,2018,15.577
+Kab. Nias Utara,Sumatera Utara,2018,16.699
+Kab. Nias Barat,Sumatera Utara,2018,16.499
+Kota Gunungsitoli,Sumatera Utara,2018,16.496
+Kab. Limapuluh Kota,Sumatera Barat,2018,13.129
+Kab. Agam,Sumatera Barat,2018,13.531
+Kab. Kepulauan Mentawai,Sumatera Barat,2018,13.585
+Kab. Padang Pariaman,Sumatera Barat,2018,14.828
+Kab. Pasaman,Sumatera Barat,2018,12.099
+Kab. Pesisir Selatan,Sumatera Barat,2018,13.888
+Kab. Sijunjung,Sumatera Barat,2018,13.08
+Kab. Solok,Sumatera Barat,2018,13.428
+Kab. Tanah Datar,Sumatera Barat,2018,13.514
+Kota Bukit Tinggi,Sumatera Barat,2018,13.645
+Kota Padang Panjang,Sumatera Barat,2018,13.028
+Kota Padang,Sumatera Barat,2018,14.723
+Kota Payakumbuh,Sumatera Barat,2018,15.262
+Kota Sawahlunto,Sumatera Barat,2018,14.165
+Kota Solok,Sumatera Barat,2018,14.107
+Kota Pariaman,Sumatera Barat,2018,17.62
+Kab. Pasaman Barat,Sumatera Barat,2018,13.861
+Kab. Dharmasraya,Sumatera Barat,2018,15.001
+Kab. Solok Selatan,Sumatera Barat,2018,14.534
+Kab. Bengkalis,Riau,2018,13.907
+Kab. Indragiri Hilir,Riau,2018,15.798
+Kab. Indragiri Hulu,Riau,2018,14.365
+Kab. Kampar,Riau,2018,13.571
+Kab. Kuantan Singingi,Riau,2018,14.031
+Kab. Pelalawan,Riau,2018,14.216
+Kab. Rokan Hilir,Riau,2018,17.222
+Kab. Rokan Hulu,Riau,2018,11.602
+Kab. Siak,Riau,2018,13.313
+Kota Dumai,Riau,2018,16.636
+Kota Pekanbaru,Riau,2018,12.267
+Kab. Kepulauan Meranti,Riau,2018,13.842
+Kab. Batanghari,Jambi,2018,19.357
+Kab. Bungo,Jambi,2018,17.972
+Kab. Kerinci,Jambi,2018,14.197
+Kab. Merangin,Jambi,2018,17.437
+Kab. Muaro Jambi,Jambi,2018,19.642
+Kab. Sarolangun,Jambi,2018,19.716
+Kab. Tanjung Jabung Barat,Jambi,2018,18.188
+Kab. Tanjung Jabung Timur,Jambi,2018,17.186
+Kab. Tebo,Jambi,2018,16.065
+Kota Jambi,Jambi,2018,19.847
+Kota Sungai Penuh,Jambi,2018,14.888
+Kab. Lahat,Sumatera Selatan,2018,21.412
+Kab. Musi Banyuasin,Sumatera Selatan,2018,21.505
+Kab. Musi Rawas,Sumatera Selatan,2018,22.489
+Kab. Muara Enim,Sumatera Selatan,2018,22.299
+Kab. Ogan Komering Ilir,Sumatera Selatan,2018,18.936
+Kab. Ogan Komering Ulu,Sumatera Selatan,2018,21.422
+Kota Palembang,Sumatera Selatan,2018,24.241
+Kota Prabumulih,Sumatera Selatan,2018,22.404
+Kota Pagar Alam,Sumatera Selatan,2018,18.61
+Kota Lubuk Linggau,Sumatera Selatan,2018,22.468
+Kab. Banyuasin,Sumatera Selatan,2018,20.962
+Kab. Ogan Ilir,Sumatera Selatan,2018,23.303
+Kab. OKU Timur,Sumatera Selatan,2018,21.95
+Kab. OKU Selatan,Sumatera Selatan,2018,17.603
+Kab. Empat Lawang,Sumatera Selatan,2018,20.429
+Kab. Penukal Abab Lematang Ilir,Sumatera Selatan,2018,23.278
+Kab. Musi Rawas Utara,Sumatera Selatan,2018,20.428
+Kab. Bengkulu Selatan,Bengkulu,2018,16.143
+Kab. Bengkulu Utara,Bengkulu,2018,15.035
+Kab. Rejang Lebong,Bengkulu,2018,20.609
+Kota Bengkulu,Bengkulu,2018,17.1
+Kab. Kaur,Bengkulu,2018,15.097
+Kab. Seluma,Bengkulu,2018,16.373
+Kab. Mukomuko,Bengkulu,2018,14.395
+Kab. Lebong,Bengkulu,2018,17.251
+Kab. Kepahiang,Bengkulu,2018,19.365
+Kab. Bengkulu Tengah,Bengkulu,2018,17.991
+Kab. Lampung Barat,Lampung,2018,15.907
+Kab. Lampung Selatan,Lampung,2018,17.786
+Kab. Lampung Tengah,Lampung,2018,18.229
+Kab. Lampung Utara,Lampung,2018,18.788
+Kab. Lampung Timur,Lampung,2018,16.908
+Kab. Tanggamus,Lampung,2018,15.369
+Kab. Tulang Bawang,Lampung,2018,17.896
+Kab. Way Kanan,Lampung,2018,20.129
+Kota Bandar Lampung,Lampung,2018,17.788
+Kota Metro,Lampung,2018,18.295
+Kab. Pesawaran,Lampung,2018,16.826
+Kab. Pringsewu,Lampung,2018,16.445
+Kab. Mesuji,Lampung,2018,18.121
+Kab. Tulang Bawang Barat,Lampung,2018,19.515
+Kab. Pesisir Barat,Lampung,2018,14.372
+Provinsi DKI Jakarta,DKI Jakarta,2018,38.663
+Kab. Bandung,Jawa Barat,2018,17.632
+Kab. Bekasi,Jawa Barat,2018,31.25
+Kab. Bogor,Jawa Barat,2018,24.351
+Kab. Ciamis,Jawa Barat,2018,12.144
+Kab. Cianjur,Jawa Barat,2018,14.814
+Kab. Cirebon,Jawa Barat,2018,15.806
+Kab. Garut,Jawa Barat,2018,11.901
+Kab. Indramayu,Jawa Barat,2018,18.994
+Kab. Karawang,Jawa Barat,2018,27.296
+Kab. Kuningan,Jawa Barat,2018,12.903
+Kab. Majalengka,Jawa Barat,2018,13.858
+Kab. Purwakarta,Jawa Barat,2018,22.781
+Kab. Subang,Jawa Barat,2018,21.524
+Kab. Sukabumi,Jawa Barat,2018,13.826
+Kab. Sumedang,Jawa Barat,2018,14.758
+Kab. Tasikmalaya,Jawa Barat,2018,11.156
+Kota Bandung,Jawa Barat,2018,24.15
+Kota Bekasi,Jawa Barat,2018,39.002
+Kota Bogor,Jawa Barat,2018,30.877
+Kota Cirebon,Jawa Barat,2018,15.586
+Kota Depok,Jawa Barat,2018,39.169
+Kota Sukabumi,Jawa Barat,2018,19.501
+Kota Tasikmalaya,Jawa Barat,2018,13.376
+Kota Cimahi,Jawa Barat,2018,23.819
+Kota Banjar,Jawa Barat,2018,12.36
+Kab. Bandung Barat,Jawa Barat,2018,20.176
+Kab. Pangandaran,Jawa Barat,2018,11.153
+Kab. Banjarnegara,Jawa Tengah,2018,14.307
+Kab. Banyumas,Jawa Tengah,2018,12.2
+Kab. Batang,Jawa Tengah,2018,17.996
+Kab. Blora,Jawa Tengah,2018,18.935
+Kab. Boyolali,Jawa Tengah,2018,17.504
+Kab. Brebes,Jawa Tengah,2018,14.712
+Kab. Cilacap,Jawa Tengah,2018,11.986
+Kab. Demak,Jawa Tengah,2018,20.51
+Kab. Grobogan,Jawa Tengah,2018,19.383
+Kab. Jepara,Jawa Tengah,2018,17.302
+Kab. Karanganyar,Jawa Tengah,2018,16.16
+Kab. Kebumen,Jawa Tengah,2018,12.709
+Kab. Kendal,Jawa Tengah,2018,19.13
+Kab. Klaten,Jawa Tengah,2018,15.627
+Kab. Kudus,Jawa Tengah,2018,18.867
+Kab. Magelang,Jawa Tengah,2018,15.254
+Kab. Pati,Jawa Tengah,2018,18.344
+Kab. Pekalongan,Jawa Tengah,2018,16.772
+Kab. Pemalang,Jawa Tengah,2018,16.304
+Kab. Purbalingga,Jawa Tengah,2018,14.305
+Kab. Purworejo,Jawa Tengah,2018,13.629
+Kab. Rembang,Jawa Tengah,2018,17.661
+Kab. Semarang,Jawa Tengah,2018,16.743
+Kab. Sragen,Jawa Tengah,2018,18.935
+Kab. Sukoharjo,Jawa Tengah,2018,16.308
+Kab. Tegal,Jawa Tengah,2018,15.715
+Kab. Temanggung,Jawa Tengah,2018,15.196
+Kab. Wonogiri,Jawa Tengah,2018,11.924
+Kab. Wonosobo,Jawa Tengah,2018,13.891
+Kota Magelang,Jawa Tengah,2018,17.253
+Kota Pekalongan,Jawa Tengah,2018,19.122
+Kota Salatiga,Jawa Tengah,2018,15.834
+Kota Semarang,Jawa Tengah,2018,20.874
+Kota Surakarta,Jawa Tengah,2018,19.073
+Kota Tegal,Jawa Tengah,2018,19.111
+Kab. Bantul,DI Yogyakarta,2018,12.519
+Kab. Gunung Kidul,DI Yogyakarta,2018,11.547
+Kab. Kulon Progo,DI Yogyakarta,2018,13.33
+Kab. Sleman,DI Yogyakarta,2018,14.38
+Kota Yogyakarta,DI Yogyakarta,2018,13.592
+Kab. Bangkalan,Jawa Timur,2018,16.248
+Kab. Banyuwangi,Jawa Timur,2018,11.58
+Kab. Blitar,Jawa Timur,2018,13.162
+Kab. Bojonegoro,Jawa Timur,2018,19.793
+Kab. Bondowoso,Jawa Timur,2018,14.601
+Kab. Gresik,Jawa Timur,2018,19.109
+Kab. Jember,Jawa Timur,2018,13.383
+Kab. Jombang,Jawa Timur,2018,20.868
+Kab. Kediri,Jawa Timur,2018,16.748
+Kab. Lamongan,Jawa Timur,2018,20.713
+Kab. Lumajang,Jawa Timur,2018,13.694
+Kab. Madiun,Jawa Timur,2018,17.207
+Kab. Magetan,Jawa Timur,2018,15.773
+Kab. Malang,Jawa Timur,2018,13.829
+Kab. Mojokerto,Jawa Timur,2018,20.779
+Kab. Nganjuk,Jawa Timur,2018,18.194
+Kab. Ngawi,Jawa Timur,2018,18.609
+Kab. Pacitan,Jawa Timur,2018,11.271
+Kab. Pamekasan,Jawa Timur,2018,14.453
+Kab. Pasuruan,Jawa Timur,2018,17.527
+Kab. Ponorogo,Jawa Timur,2018,12.411
+Kab. Probolinggo,Jawa Timur,2018,15.556
+Kab. Sampang,Jawa Timur,2018,15.187
+Kab. Sidoarjo,Jawa Timur,2018,21.309
+Kab. Situbondo,Jawa Timur,2018,14.047
+Kab. Sumenep,Jawa Timur,2018,12.986
+Kab. Trenggalek,Jawa Timur,2018,11.433
+Kab. Tuban,Jawa Timur,2018,18.711
+Kab. Tulungagung,Jawa Timur,2018,12.034
+Kota Blitar,Jawa Timur,2018,12.835
+Kota Kediri,Jawa Timur,2018,16.109
+Kota Madiun,Jawa Timur,2018,17.757
+Kota Malang,Jawa Timur,2018,17.607
+Kota Mojokerto,Jawa Timur,2018,21.882
+Kota Pasuruan,Jawa Timur,2018,17.986
+Kota Probolinggo,Jawa Timur,2018,15.546
+Kota Surabaya,Jawa Timur,2018,23.436
+Kota Batu,Jawa Timur,2018,16.025
+Kab. Bengkayang,Kalimantan Barat,2018,13.847
+Kab. Landak,Kalimantan Barat,2018,14.214
+Kab. Kapuas Hulu,Kalimantan Barat,2018,14.872
+Kab. Ketapang,Kalimantan Barat,2018,15.802
+Kab. Mempawah,Kalimantan Barat,2018,19.835
+Kab. Sambas,Kalimantan Barat,2018,15.524
+Kab. Sanggau,Kalimantan Barat,2018,13.113
+Kab. Sintang,Kalimantan Barat,2018,14.392
+Kota Pontianak,Kalimantan Barat,2018,21.563
+Kota Singkawang,Kalimantan Barat,2018,18.63
+Kab. Sekadau,Kalimantan Barat,2018,12.579
+Kab. Melawi,Kalimantan Barat,2018,15.755
+Kab. Kayong Utara,Kalimantan Barat,2018,17.551
+Kab. Kubu Raya,Kalimantan Barat,2018,19.308
+Kab. Barito Selatan,Kalimantan Tengah,2018,14.817
+Kab. Barito Utara,Kalimantan Tengah,2018,11.848
+Kab. Kapuas,Kalimantan Tengah,2018,15.243
+Kab. Kotawaringin Barat,Kalimantan Tengah,2018,15.371
+Kab. Kotawaringin Timur,Kalimantan Tengah,2018,17.014
+Kota Palangkaraya,Kalimantan Tengah,2018,16.275
+Kab. Katingan,Kalimantan Tengah,2018,16.242
+Kab. Seruyan,Kalimantan Tengah,2018,15.689
+Kab. Sukamara,Kalimantan Tengah,2018,15.297
+Kab. Lamandau,Kalimantan Tengah,2018,16.223
+Kab. Gunung Mas,Kalimantan Tengah,2018,11.823
+Kab. Pulang Pisau,Kalimantan Tengah,2018,19.465
+Kab. Murung Raya,Kalimantan Tengah,2018,15.597
+Kab. Barito Timur,Kalimantan Tengah,2018,15.425
+Kab. Banjar,Kalimantan Selatan,2018,17.385
+Kab. Barito Kuala,Kalimantan Selatan,2018,20.939
+Kab. Hulu Sungai Selatan,Kalimantan Selatan,2018,20.776
+Kab. Hulu Sungai Tengah,Kalimantan Selatan,2018,16.916
+Kab. Hulu Sungai Utara,Kalimantan Selatan,2018,22.028
+Kab. Kotabaru,Kalimantan Selatan,2018,12.778
+Kab. Tabalong,Kalimantan Selatan,2018,13.645
+Kab. Tanah Laut,Kalimantan Selatan,2018,14.223
+Kab. Tapin,Kalimantan Selatan,2018,21.004
+Kota Banjarbaru,Kalimantan Selatan,2018,17.071
+Kota Banjarmasin,Kalimantan Selatan,2018,19.416
+Kab. Balangan,Kalimantan Selatan,2018,14.248
+Kab. Tanah Bumbu,Kalimantan Selatan,2018,14.095
+Kab. Berau,Kalimantan Timur,2018,15.13
+Kab. Kutai Kartanegara,Kalimantan Timur,2018,17.762
+Kab. Kutai Barat,Kalimantan Timur,2018,14.718
+Kab. Kutai Timur,Kalimantan Timur,2018,16.917
+Kab. Paser,Kalimantan Timur,2018,13.59
+Kota Balikpapan,Kalimantan Timur,2018,14.412
+Kota Bontang,Kalimantan Timur,2018,14.761
+Kota Samarinda,Kalimantan Timur,2018,17.276
+Kab. Penajam Paser Utara,Kalimantan Timur,2018,14.938
+Kab. Mahakam Ulu,Kalimantan Timur,2018,17.703
+Kab. Bolaang Mongondow,Sulawesi Utara,2018,12.263
+Kab. Minahasa,Sulawesi Utara,2018,11.588
+Kab. Sangihe,Sulawesi Utara,2018,11.364
+Kota Bitung,Sulawesi Utara,2018,10.806
+Kota Manado,Sulawesi Utara,2018,11.891
+Kab. Kepulauan Talaud,Sulawesi Utara,2018,11.608
+Kab. Minahasa Selatan,Sulawesi Utara,2018,11.675
+Kota Tomohon,Sulawesi Utara,2018,12.182
+Kab. Minahasa Utara,Sulawesi Utara,2018,10.808
+Kab. Kep. Siau Tagulandang Biaro,Sulawesi Utara,2018,11.003
+Kota Kotamobagu,Sulawesi Utara,2018,13.415
+Kab. Bolaang Mongondow Utara,Sulawesi Utara,2018,11.303
+Kab. Minahasa Tenggara,Sulawesi Utara,2018,11.751
+Kab. Bolaang Mongondow Timur,Sulawesi Utara,2018,11.937
+Kab. Bolaang Mongondow Selatan,Sulawesi Utara,2018,12.133
+Kab. Banggai,Sulawesi Tengah,2018,12.869
+Kab. Banggai Kepulauan,Sulawesi Tengah,2018,11.84
+Kab. Buol,Sulawesi Tengah,2018,13.311
+Kab. Toli-Toli,Sulawesi Tengah,2018,13.777
+Kab. Donggala,Sulawesi Tengah,2018,14.72
+Kab. Morowali,Sulawesi Tengah,2018,14.735
+Kab. Poso,Sulawesi Tengah,2018,16.979
+Kota Palu,Sulawesi Tengah,2018,18.535
+Kab. Parigi Moutong,Sulawesi Tengah,2018,15.228
+Kab. Tojo Una Una,Sulawesi Tengah,2018,14.775
+Kab. Sigi,Sulawesi Tengah,2018,18.911
+Kab. Banggai Laut,Sulawesi Tengah,2018,10.903
+Kab. Morowali Utara,Sulawesi Tengah,2018,15.552
+Kab. Bantaeng,Sulawesi Selatan,2018,13.945
+Kab. Barru,Sulawesi Selatan,2018,13.11
+Kab. Bone,Sulawesi Selatan,2018,13.44
+Kab. Bulukumba,Sulawesi Selatan,2018,13.174
+Kab. Enrekang,Sulawesi Selatan,2018,20.107
+Kab. Gowa,Sulawesi Selatan,2018,14.116
+Kab. Jeneponto,Sulawesi Selatan,2018,12.777
+Kab. Luwu,Sulawesi Selatan,2018,20.765
+Kab. Luwu Utara,Sulawesi Selatan,2018,19.75
+Kab. Maros,Sulawesi Selatan,2018,14.388
+Kab. Pangkajene Kepulauan,Sulawesi Selatan,2018,13.892
+Kota Palopo,Sulawesi Selatan,2018,22.488
+Kab. Luwu Timur,Sulawesi Selatan,2018,17.23
+Kab. Pinrang,Sulawesi Selatan,2018,17.501
+Kab. Sinjai,Sulawesi Selatan,2018,13.985
+Kab. Kepulauan Selayar,Sulawesi Selatan,2018,10.996
+Kab. Sidenreng Rappang,Sulawesi Selatan,2018,16.595
+Kab. Soppeng,Sulawesi Selatan,2018,13.901
+Kab. Takalar,Sulawesi Selatan,2018,13.506
+Kab. Tana Toraja,Sulawesi Selatan,2018,20.92
+Kab. Wajo,Sulawesi Selatan,2018,14.378
+Kota Pare-pare,Sulawesi Selatan,2018,12.785
+Kota Makassar,Sulawesi Selatan,2018,14.802
+Kab. Toraja Utara,Sulawesi Selatan,2018,22.186
+Kab. Buton,Sulawesi Tenggara,2018,10.085
+Kab. Konawe,Sulawesi Tenggara,2018,15.937
+Kab. Kolaka,Sulawesi Tenggara,2018,14.547
+Kab. Muna,Sulawesi Tenggara,2018,10.664
+Kota Kendari,Sulawesi Tenggara,2018,12.626
+Kota Bau-bau,Sulawesi Tenggara,2018,10.308
+Kab. Konawe Selatan,Sulawesi Tenggara,2018,12.454
+Kab. Bombana,Sulawesi Tenggara,2018,11.221
+Kab. Wakatobi,Sulawesi Tenggara,2018,8.786
+Kab. Kolaka Utara,Sulawesi Tenggara,2018,16.453
+Kab. Konawe Utara,Sulawesi Tenggara,2018,14.727
+Kab. Buton Utara,Sulawesi Tenggara,2018,10.145
+Kab. Konawe Kepulauan,Sulawesi Tenggara,2018,10.424
+Kab. Kolaka Timur,Sulawesi Tenggara,2018,16.169
+Kab. Muna Barat,Sulawesi Tenggara,2018,10.735
+Kab. Buton Tengah,Sulawesi Tenggara,2018,10.801
+Kab. Buton Selatan,Sulawesi Tenggara,2018,9.707
+Kab. Badung,Bali,2018,11.274
+Kab. Bangli,Bali,2018,11.105
+Kab. Buleleng,Bali,2018,12.611
+Kab. Gianyar,Bali,2018,11.376
+Kab. Jembrana,Bali,2018,12.623
+Kab. Karangasem,Bali,2018,11.006
+Kab. Klungkung,Bali,2018,10.658
+Kab. Tabanan,Bali,2018,12.262
+Kota Denpasar,Bali,2018,11.108
+Kab. Bima,Nusa Tenggara Barat,2018,10.338
+Kab. Dompu,Nusa Tenggara Barat,2018,11.085
+Kab. Lombok Barat,Nusa Tenggara Barat,2018,11.18
+Kab. Lombok Tengah,Nusa Tenggara Barat,2018,10.921
+Kab. Lombok Timur,Nusa Tenggara Barat,2018,11.292
+Kab. Sumbawa,Nusa Tenggara Barat,2018,9.634
+Kota Mataram,Nusa Tenggara Barat,2018,12.721
+Kota Bima,Nusa Tenggara Barat,2018,10.612
+Kab. Sumbawa Barat,Nusa Tenggara Barat,2018,9.805
+Kab. Lombok Utara,Nusa Tenggara Barat,2018,12.581
+Kab. Alor,Nusa Tenggara Timur,2018,10.82
+Kab. Belu,Nusa Tenggara Timur,2018,10.392
+Kab. Ende,Nusa Tenggara Timur,2018,10.941
+Kab. Flores Timur,Nusa Tenggara Timur,2018,11.183
+Kab. Kupang,Nusa Tenggara Timur,2018,9.72
+Kab. Lembata,Nusa Tenggara Timur,2018,10.913
+Kab. Manggarai,Nusa Tenggara Timur,2018,12.25
+Kab. Ngada,Nusa Tenggara Timur,2018,11.059
+Kab. Sikka,Nusa Tenggara Timur,2018,10.573
+Kab. Sumba Barat,Nusa Tenggara Timur,2018,9.544
+Kab. Sumba Timur,Nusa Tenggara Timur,2018,8.558
+Kab. Timor Tengah Selatan,Nusa Tenggara Timur,2018,9.937
+Kab. Timor Tengah Utara,Nusa Tenggara Timur,2018,10.317
+Kota Kupang,Nusa Tenggara Timur,2018,9.597
+Kab. Rote Ndao,Nusa Tenggara Timur,2018,8.688
+Kab. Manggarai Barat,Nusa Tenggara Timur,2018,11.338
+Kab. Nagekeo,Nusa Tenggara Timur,2018,10.905
+Kab. Sumba Barat Daya,Nusa Tenggara Timur,2018,9.293
+Kab. Sumba Tengah,Nusa Tenggara Timur,2018,9.116
+Kab. Manggarai Timur,Nusa Tenggara Timur,2018,12.156
+Kab. Sabu Raijua,Nusa Tenggara Timur,2018,8.682
+Kab. Malaka,Nusa Tenggara Timur,2018,9.637
+Kab. Kepulauan Tanimbar,Maluku,2018,6.953
+Kab. Maluku Tengah,Maluku,2018,11.671
+Kab. Maluku Tenggara,Maluku,2018,8.052
+Kab. Buru,Maluku,2018,11.1
+Kota Ambon,Maluku,2018,10.221
+Kab. Seram Bagian Barat,Maluku,2018,11.247
+Kab. Seram Bagian Timur,Maluku,2018,10.976
+Kab. Kepulauan Aru,Maluku,2018,9.31
+Kota Tual,Maluku,2018,8.305
+Kab. Maluku Barat Daya,Maluku,2018,8.623
+Kab. Buru Selatan,Maluku,2018,11.077
+Kab. Biak Numfor,Papua,2018,9.358
+Kab. Jayapura,Papua,2018,13.84
+Kab. Jayawijaya,Papua,2018,19.486
+Kab. Merauke,Papua,2018,14.834
+Kab. Mimika,Papua,2018,14.923
+Kab. Nabire,Papua,2018,15.612
+Kab. Paniai,Papua,2018,19.214
+Kab. Puncak Jaya,Papua,2018,15.752
+Kab. Kepulauan Yapen,Papua,2018,11.076
+Kota Jayapura,Papua,2018,11.721
+Kab. Sarmi,Papua,2018,12.858
+Kab. Keerom,Papua,2018,14.997
+Kab. Yahukimo,Papua,2018,17.525
+Kab. Pegunungan Bintang,Papua,2018,17.975
+Kab. Tolikara,Papua,2018,16.687
+Kab. Boven Digoel,Papua,2018,14.853
+Kab. Mappi,Papua,2018,14.345
+Kab. Asmat,Papua,2018,14.301
+Kab. Waropen,Papua,2018,13.981
+Kab. Supiori,Papua,2018,9.135
+Kab. Mamberamo Raya,Papua,2018,13.58
+Kab. Mamberamo Tengah,Papua,2018,17.672
+Kab. Yalimo,Papua,2018,18.282
+Kab. Lanny Jaya,Papua,2018,19.771
+Kab. Nduga,Papua,2018,16.639
+Kab. Dogiyai,Papua,2018,16.656
+Kab. Puncak,Papua,2018,17.172
+Kab. Intan Jaya,Papua,2018,18.495
+Kab. Deiyai,Papua,2018,17.918
+Kab. Halmahera Tengah,Maluku Utara,2018,10.617
+Kota Ternate,Maluku Utara,2018,10.967
+Kab. Halmahera Barat,Maluku Utara,2018,10.554
+Kab. Halmahera Timur,Maluku Utara,2018,10.951
+Kab. Halmahera Selatan,Maluku Utara,2018,11.018
+Kab. Halmahera Utara,Maluku Utara,2018,10.624
+Kab. Kepulauan Sula,Maluku Utara,2018,10.415
+Kota Tidore Kepulauan,Maluku Utara,2018,10.903
+Kab. Pulau Morotai,Maluku Utara,2018,10.271
+Kab. Pulau Taliabu,Maluku Utara,2018,10.562
+Kab. Lebak,Banten,2018,17.452
+Kab. Pandeglang,Banten,2018,15.341
+Kab. Serang,Banten,2018,24.316
+Kab. Tangerang,Banten,2018,30.983
+Kota Cilegon,Banten,2018,23.035
+Kota Tangerang,Banten,2018,38.583
+Kota Serang,Banten,2018,26.502
+Kota Tangerang Selatan,Banten,2018,37.346
+Kab. Bangka,Bangka Belitung,2018,14.597
+Kab. Belitung,Bangka Belitung,2018,13.514
+Kota Pangkal Pinang,Bangka Belitung,2018,14.829
+Kab. Bangka Selatan,Bangka Belitung,2018,14.382
+Kab. Bangka Tengah,Bangka Belitung,2018,14.6
+Kab. Bangka Barat,Bangka Belitung,2018,14.946
+Kab. Belitung Timur,Bangka Belitung,2018,13.257
+Kab. Boalemo,Gorontalo,2018,11.839
+Kab. Gorontalo,Gorontalo,2018,11.773
+Kota Gorontalo,Gorontalo,2018,13.151
+Kab. Pohuwato,Gorontalo,2018,13.212
+Kab. Bone Bolango,Gorontalo,2018,11.855
+Kab. Gorontalo Utara,Gorontalo,2018,11.599
+Kab. Natuna,Kepulauan Riau,2018,15.611
+Kab. Kepulauan Anambas,Kepulauan Riau,2018,14.62
+Kab. Karimun,Kepulauan Riau,2018,15.723
+Kota Batam,Kepulauan Riau,2018,15.094
+Kota Tanjung Pinang,Kepulauan Riau,2018,15.329
+Kab. Lingga,Kepulauan Riau,2018,15.054
+Kab. Bintan,Kepulauan Riau,2018,14.556
+Kab. Fak Fak,Papua Barat,2018,13.476
+Kab. Manokwari,Papua Barat,2018,11.833
+Kab. Sorong,Papua Barat,2018,12.562
+Kota Sorong,Papua Barat,2018,11.722
+Kab. Raja Ampat,Papua Barat,2018,11.148
+Kab. Sorong Selatan,Papua Barat,2018,13.593
+Kab. Teluk Bintuni,Papua Barat,2018,15.027
+Kab. Teluk Wondama,Papua Barat,2018,14.308
+Kab. Kaimana,Papua Barat,2018,14.141
+Kab. Maybrat,Papua Barat,2018,15.585
+Kab. Tambrauw,Papua Barat,2018,15.656
+Kab. Manokwari Selatan,Papua Barat,2018,13.852
+Kab. Pegunungan Arfak,Papua Barat,2018,14.242
+Kab. Majene,Sulawesi Barat,2018,14.914
+Kab. Mamuju,Sulawesi Barat,2018,17.03
+Kab. Polewali Mandar,Sulawesi Barat,2018,16.228
+Kab. Mamasa,Sulawesi Barat,2018,18.362
+Kab. Pasangkayu,Sulawesi Barat,2018,14.869
+Kab. Mamuju Tengah,Sulawesi Barat,2018,16.239
+Kab. Bulungan,Kalimantan Utara,2018,12.904
+Kab. Malinau,Kalimantan Utara,2018,13.873
+Kab. Nunukan,Kalimantan Utara,2018,11.562
+Kota Tarakan,Kalimantan Utara,2018,12.941
+Kab. Tana Tidung,Kalimantan Utara,2018,11.476
+Kab. Aceh Barat,Aceh,2019,19.797
+Kab. Aceh Besar,Aceh,2019,16.622
+Kab. Aceh Selatan,Aceh,2019,23.646
+Kab. Aceh Singkil,Aceh,2019,23.317
+Kab. Aceh Tengah,Aceh,2019,17.848
+Kab. Aceh Tenggara,Aceh,2019,18.975
+Kab. Aceh Timur,Aceh,2019,17.56
+Kab. Aceh Utara,Aceh,2019,20.275
+Kab. Bireuen,Aceh,2019,20.601
+Kab. Pidie,Aceh,2019,18.5
+Kab. Simeulue,Aceh,2019,14.569
+Kota Banda Aceh,Aceh,2019,17.738
+Kota Sabang,Aceh,2019,14.048
+Kota Langsa,Aceh,2019,19.502
+Kota Lhokseumawe,Aceh,2019,21.022
+Kab. Gayo Lues,Aceh,2019,17.661
+Kab. Aceh Barat Daya,Aceh,2019,23.712
+Kab. Aceh Jaya,Aceh,2019,17.88
+Kab. Nagan Raya,Aceh,2019,22.015
+Kab. Aceh Tamiang,Aceh,2019,18.149
+Kab. Bener Meriah,Aceh,2019,17.19
+Kab. Pidie Jaya,Aceh,2019,20.121
+Kota Subulussalam,Aceh,2019,23.505
+Kab. Asahan,Sumatera Utara,2019,21.349
+Kab. Dairi,Sumatera Utara,2019,18.245
+Kab. Deli Serdang,Sumatera Utara,2019,25.259
+Kab. Karo,Sumatera Utara,2019,16.06
+Kab. Labuhanbatu,Sumatera Utara,2019,25.555
+Kab. Langkat,Sumatera Utara,2019,18.29
+Kab. Mandailing Natal,Sumatera Utara,2019,21.079
+Kab. Nias,Sumatera Utara,2019,16.547
+Kab. Simalungun,Sumatera Utara,2019,20.1
+Kab. Tapanuli Selatan,Sumatera Utara,2019,21.541
+Kab. Tapanuli Tengah,Sumatera Utara,2019,22.944
+Kab. Tapanuli Utara,Sumatera Utara,2019,20.991
+Kab. Toba Samosir,Sumatera Utara,2019,17.955
+Kota Binjai,Sumatera Utara,2019,23.301
+Kota Medan,Sumatera Utara,2019,44.755
+Kota Pematang Siantar,Sumatera Utara,2019,23.317
+Kota Sibolga,Sumatera Utara,2019,22.563
+Kota Tanjung Balai,Sumatera Utara,2019,24.589
+Kota Tebing Tinggi,Sumatera Utara,2019,24.986
+Kota Padang Sidempuan,Sumatera Utara,2019,23.024
+Kab. Pakpak Bharat,Sumatera Utara,2019,22.698
+Kab. Nias Selatan,Sumatera Utara,2019,16.35
+Kab. Humbang Hasundutan,Sumatera Utara,2019,22.511
+Kab. Serdang Bedagai,Sumatera Utara,2019,24.255
+Kab. Samosir,Sumatera Utara,2019,19.304
+Kab. Batu Bara,Sumatera Utara,2019,23.902
+Kab. Padang Lawas,Sumatera Utara,2019,21.358
+Kab. Padang Lawas Utara,Sumatera Utara,2019,22.774
+Kab. Labuhanbatu Selatan,Sumatera Utara,2019,27.619
+Kab. Labuhanbatu Utara,Sumatera Utara,2019,20.631
+Kab. Nias Utara,Sumatera Utara,2019,15.917
+Kab. Nias Barat,Sumatera Utara,2019,15.673
+Kota Gunungsitoli,Sumatera Utara,2019,16.819
+Kab. Limapuluh Kota,Sumatera Barat,2019,22.122
+Kab. Agam,Sumatera Barat,2019,23.966
+Kab. Kepulauan Mentawai,Sumatera Barat,2019,14.133
+Kab. Padang Pariaman,Sumatera Barat,2019,26.966
+Kab. Pasaman,Sumatera Barat,2019,20.268
+Kab. Pesisir Selatan,Sumatera Barat,2019,24.951
+Kab. Sijunjung,Sumatera Barat,2019,23.525
+Kab. Solok,Sumatera Barat,2019,23.827
+Kab. Tanah Datar,Sumatera Barat,2019,23.586
+Kota Bukit Tinggi,Sumatera Barat,2019,24.332
+Kota Padang Panjang,Sumatera Barat,2019,24.758
+Kota Padang,Sumatera Barat,2019,27.093
+Kota Payakumbuh,Sumatera Barat,2019,27.181
+Kota Sawahlunto,Sumatera Barat,2019,24.642
+Kota Solok,Sumatera Barat,2019,26.12
+Kota Pariaman,Sumatera Barat,2019,26.727
+Kab. Pasaman Barat,Sumatera Barat,2019,22.364
+Kab. Dharmasraya,Sumatera Barat,2019,23.554
+Kab. Solok Selatan,Sumatera Barat,2019,23.66
+Kab. Bengkalis,Riau,2019,32.231
+Kab. Indragiri Hilir,Riau,2019,28.086
+Kab. Indragiri Hulu,Riau,2019,27.35
+Kab. Kampar,Riau,2019,26.283
+Kab. Kuantan Singingi,Riau,2019,24.468
+Kab. Pelalawan,Riau,2019,28.134
+Kab. Rokan Hilir,Riau,2019,35.285
+Kab. Rokan Hulu,Riau,2019,24.972
+Kab. Siak,Riau,2019,30.291
+Kota Dumai,Riau,2019,35.542
+Kota Pekanbaru,Riau,2019,27.679
+Kab. Kepulauan Meranti,Riau,2019,26.656
+Kab. Batanghari,Jambi,2019,37.043
+Kab. Bungo,Jambi,2019,25.428
+Kab. Kerinci,Jambi,2019,22.625
+Kab. Merangin,Jambi,2019,25.84
+Kab. Muaro Jambi,Jambi,2019,49.241
+Kab. Sarolangun,Jambi,2019,30.641
+Kab. Tanjung Jabung Barat,Jambi,2019,34.405
+Kab. Tanjung Jabung Timur,Jambi,2019,38.774
+Kab. Tebo,Jambi,2019,28.695
+Kota Jambi,Jambi,2019,53.119
+Kota Sungai Penuh,Jambi,2019,22.415
+Kab. Lahat,Sumatera Selatan,2019,27.886
+Kab. Musi Banyuasin,Sumatera Selatan,2019,30.976
+Kab. Musi Rawas,Sumatera Selatan,2019,29.236
+Kab. Muara Enim,Sumatera Selatan,2019,32.065
+Kab. Ogan Komering Ilir,Sumatera Selatan,2019,31.561
+Kab. Ogan Komering Ulu,Sumatera Selatan,2019,27.906
+Kota Palembang,Sumatera Selatan,2019,43.939
+Kota Prabumulih,Sumatera Selatan,2019,33.493
+Kota Pagar Alam,Sumatera Selatan,2019,23.491
+Kota Lubuk Linggau,Sumatera Selatan,2019,29.229
+Kab. Banyuasin,Sumatera Selatan,2019,30.867
+Kab. Ogan Ilir,Sumatera Selatan,2019,40.317
+Kab. OKU Timur,Sumatera Selatan,2019,29.486
+Kab. OKU Selatan,Sumatera Selatan,2019,22.833
+Kab. Empat Lawang,Sumatera Selatan,2019,26.064
+Kab. Penukal Abab Lematang Ilir,Sumatera Selatan,2019,32.071
+Kab. Musi Rawas Utara,Sumatera Selatan,2019,28.405
+Kab. Bengkulu Selatan,Bengkulu,2019,23.62
+Kab. Bengkulu Utara,Bengkulu,2019,22.252
+Kab. Rejang Lebong,Bengkulu,2019,26.667
+Kota Bengkulu,Bengkulu,2019,22.7
+Kab. Kaur,Bengkulu,2019,22.447
+Kab. Seluma,Bengkulu,2019,22.452
+Kab. Mukomuko,Bengkulu,2019,23.338
+Kab. Lebong,Bengkulu,2019,24.156
+Kab. Kepahiang,Bengkulu,2019,24.598
+Kab. Bengkulu Tengah,Bengkulu,2019,24.421
+Kab. Lampung Barat,Lampung,2019,21.824
+Kab. Lampung Selatan,Lampung,2019,19.632
+Kab. Lampung Tengah,Lampung,2019,19.833
+Kab. Lampung Utara,Lampung,2019,21.597
+Kab. Lampung Timur,Lampung,2019,18.301
+Kab. Tanggamus,Lampung,2019,20.083
+Kab. Tulang Bawang,Lampung,2019,21.239
+Kab. Way Kanan,Lampung,2019,23.933
+Kota Bandar Lampung,Lampung,2019,20.682
+Kota Metro,Lampung,2019,18.912
+Kab. Pesawaran,Lampung,2019,20.157
+Kab. Pringsewu,Lampung,2019,18.78
+Kab. Mesuji,Lampung,2019,24.929
+Kab. Tulang Bawang Barat,Lampung,2019,22.369
+Kab. Pesisir Barat,Lampung,2019,19.309
+Provinsi DKI Jakarta,DKI Jakarta,2019,41.083
+Kab. Bandung,Jawa Barat,2019,21.505
+Kab. Bekasi,Jawa Barat,2019,33.311
+Kab. Bogor,Jawa Barat,2019,28.637
+Kab. Ciamis,Jawa Barat,2019,16.323
+Kab. Cianjur,Jawa Barat,2019,22.716
+Kab. Cirebon,Jawa Barat,2019,20.054
+Kab. Garut,Jawa Barat,2019,18.095
+Kab. Indramayu,Jawa Barat,2019,23.198
+Kab. Karawang,Jawa Barat,2019,30.008
+Kab. Kuningan,Jawa Barat,2019,17.618
+Kab. Majalengka,Jawa Barat,2019,22.594
+Kab. Purwakarta,Jawa Barat,2019,29.491
+Kab. Subang,Jawa Barat,2019,26.586
+Kab. Sukabumi,Jawa Barat,2019,20.499
+Kab. Sumedang,Jawa Barat,2019,23.176
+Kab. Tasikmalaya,Jawa Barat,2019,15.266
+Kota Bandung,Jawa Barat,2019,26.833
+Kota Bekasi,Jawa Barat,2019,41.59
+Kota Bogor,Jawa Barat,2019,31.914
+Kota Cirebon,Jawa Barat,2019,18.644
+Kota Depok,Jawa Barat,2019,39.471
+Kota Sukabumi,Jawa Barat,2019,25.078
+Kota Tasikmalaya,Jawa Barat,2019,16.011
+Kota Cimahi,Jawa Barat,2019,28.574
+Kota Banjar,Jawa Barat,2019,14.774
+Kab. Bandung Barat,Jawa Barat,2019,28.085
+Kab. Pangandaran,Jawa Barat,2019,13.378
+Kab. Banjarnegara,Jawa Tengah,2019,18.623
+Kab. Banyumas,Jawa Tengah,2019,14.657
+Kab. Batang,Jawa Tengah,2019,23.291
+Kab. Blora,Jawa Tengah,2019,19.44
+Kab. Boyolali,Jawa Tengah,2019,20.319
+Kab. Brebes,Jawa Tengah,2019,16.781
+Kab. Cilacap,Jawa Tengah,2019,14.34
+Kab. Demak,Jawa Tengah,2019,25.651
+Kab. Grobogan,Jawa Tengah,2019,21.744
+Kab. Jepara,Jawa Tengah,2019,20.736
+Kab. Karanganyar,Jawa Tengah,2019,20.046
+Kab. Kebumen,Jawa Tengah,2019,15.471
+Kab. Kendal,Jawa Tengah,2019,24.107
+Kab. Klaten,Jawa Tengah,2019,18.027
+Kab. Kudus,Jawa Tengah,2019,22.805
+Kab. Magelang,Jawa Tengah,2019,21.0
+Kab. Pati,Jawa Tengah,2019,20.395
+Kab. Pekalongan,Jawa Tengah,2019,21.992
+Kab. Pemalang,Jawa Tengah,2019,19.146
+Kab. Purbalingga,Jawa Tengah,2019,17.005
+Kab. Purworejo,Jawa Tengah,2019,17.474
+Kab. Rembang,Jawa Tengah,2019,19.658
+Kab. Semarang,Jawa Tengah,2019,21.047
+Kab. Sragen,Jawa Tengah,2019,21.663
+Kab. Sukoharjo,Jawa Tengah,2019,19.211
+Kab. Tegal,Jawa Tengah,2019,17.699
+Kab. Temanggung,Jawa Tengah,2019,21.624
+Kab. Wonogiri,Jawa Tengah,2019,15.611
+Kab. Wonosobo,Jawa Tengah,2019,20.082
+Kota Magelang,Jawa Tengah,2019,21.557
+Kota Pekalongan,Jawa Tengah,2019,24.158
+Kota Salatiga,Jawa Tengah,2019,21.531
+Kota Semarang,Jawa Tengah,2019,25.135
+Kota Surakarta,Jawa Tengah,2019,23.063
+Kota Tegal,Jawa Tengah,2019,21.053
+Kab. Bantul,DI Yogyakarta,2019,13.699
+Kab. Gunung Kidul,DI Yogyakarta,2019,13.519
+Kab. Kulon Progo,DI Yogyakarta,2019,15.6
+Kab. Sleman,DI Yogyakarta,2019,17.723
+Kota Yogyakarta,DI Yogyakarta,2019,14.498
+Kab. Bangkalan,Jawa Timur,2019,18.665
+Kab. Banyuwangi,Jawa Timur,2019,16.038
+Kab. Blitar,Jawa Timur,2019,17.438
+Kab. Bojonegoro,Jawa Timur,2019,21.945
+Kab. Bondowoso,Jawa Timur,2019,19.247
+Kab. Gresik,Jawa Timur,2019,22.832
+Kab. Jember,Jawa Timur,2019,18.691
+Kab. Jombang,Jawa Timur,2019,26.935
+Kab. Kediri,Jawa Timur,2019,22.003
+Kab. Lamongan,Jawa Timur,2019,24.421
+Kab. Lumajang,Jawa Timur,2019,18.174
+Kab. Madiun,Jawa Timur,2019,19.647
+Kab. Magetan,Jawa Timur,2019,18.612
+Kab. Malang,Jawa Timur,2019,18.643
+Kab. Mojokerto,Jawa Timur,2019,26.309
+Kab. Nganjuk,Jawa Timur,2019,21.849
+Kab. Ngawi,Jawa Timur,2019,20.522
+Kab. Pacitan,Jawa Timur,2019,15.678
+Kab. Pamekasan,Jawa Timur,2019,17.118
+Kab. Pasuruan,Jawa Timur,2019,22.726
+Kab. Ponorogo,Jawa Timur,2019,17.831
+Kab. Probolinggo,Jawa Timur,2019,20.431
+Kab. Sampang,Jawa Timur,2019,17.43
+Kab. Sidoarjo,Jawa Timur,2019,26.334
+Kab. Situbondo,Jawa Timur,2019,18.604
+Kab. Sumenep,Jawa Timur,2019,14.639
+Kab. Trenggalek,Jawa Timur,2019,16.774
+Kab. Tuban,Jawa Timur,2019,21.791
+Kab. Tulungagung,Jawa Timur,2019,17.199
+Kota Blitar,Jawa Timur,2019,17.861
+Kota Kediri,Jawa Timur,2019,20.512
+Kota Madiun,Jawa Timur,2019,20.56
+Kota Malang,Jawa Timur,2019,22.22
+Kota Mojokerto,Jawa Timur,2019,28.915
+Kota Pasuruan,Jawa Timur,2019,22.569
+Kota Probolinggo,Jawa Timur,2019,20.028
+Kota Surabaya,Jawa Timur,2019,27.877
+Kota Batu,Jawa Timur,2019,21.401
+Kab. Bengkayang,Kalimantan Barat,2019,21.052
+Kab. Landak,Kalimantan Barat,2019,23.238
+Kab. Kapuas Hulu,Kalimantan Barat,2019,21.7
+Kab. Ketapang,Kalimantan Barat,2019,25.861
+Kab. Mempawah,Kalimantan Barat,2019,31.514
+Kab. Sambas,Kalimantan Barat,2019,23.58
+Kab. Sanggau,Kalimantan Barat,2019,22.726
+Kab. Sintang,Kalimantan Barat,2019,24.535
+Kota Pontianak,Kalimantan Barat,2019,42.877
+Kota Singkawang,Kalimantan Barat,2019,25.068
+Kab. Sekadau,Kalimantan Barat,2019,21.283
+Kab. Melawi,Kalimantan Barat,2019,25.054
+Kab. Kayong Utara,Kalimantan Barat,2019,41.766
+Kab. Kubu Raya,Kalimantan Barat,2019,40.143
+Kab. Barito Selatan,Kalimantan Tengah,2019,33.462
+Kab. Barito Utara,Kalimantan Tengah,2019,22.799
+Kab. Kapuas,Kalimantan Tengah,2019,38.099
+Kab. Kotawaringin Barat,Kalimantan Tengah,2019,22.97
+Kab. Kotawaringin Timur,Kalimantan Tengah,2019,29.514
+Kota Palangkaraya,Kalimantan Tengah,2019,39.987
+Kab. Katingan,Kalimantan Tengah,2019,29.253
+Kab. Seruyan,Kalimantan Tengah,2019,24.369
+Kab. Sukamara,Kalimantan Tengah,2019,21.888
+Kab. Lamandau,Kalimantan Tengah,2019,20.444
+Kab. Gunung Mas,Kalimantan Tengah,2019,30.146
+Kab. Pulang Pisau,Kalimantan Tengah,2019,38.652
+Kab. Murung Raya,Kalimantan Tengah,2019,25.901
+Kab. Barito Timur,Kalimantan Tengah,2019,29.117
+Kab. Banjar,Kalimantan Selatan,2019,21.28
+Kab. Barito Kuala,Kalimantan Selatan,2019,32.923
+Kab. Hulu Sungai Selatan,Kalimantan Selatan,2019,35.985
+Kab. Hulu Sungai Tengah,Kalimantan Selatan,2019,26.132
+Kab. Hulu Sungai Utara,Kalimantan Selatan,2019,42.86
+Kab. Kotabaru,Kalimantan Selatan,2019,13.965
+Kab. Tabalong,Kalimantan Selatan,2019,18.98
+Kab. Tanah Laut,Kalimantan Selatan,2019,13.709
+Kab. Tapin,Kalimantan Selatan,2019,32.274
+Kota Banjarbaru,Kalimantan Selatan,2019,18.853
+Kota Banjarmasin,Kalimantan Selatan,2019,29.599
+Kab. Balangan,Kalimantan Selatan,2019,19.075
+Kab. Tanah Bumbu,Kalimantan Selatan,2019,15.003
+Kab. Berau,Kalimantan Timur,2019,17.788
+Kab. Kutai Kartanegara,Kalimantan Timur,2019,22.608
+Kab. Kutai Barat,Kalimantan Timur,2019,23.013
+Kab. Kutai Timur,Kalimantan Timur,2019,19.559
+Kab. Paser,Kalimantan Timur,2019,16.993
+Kota Balikpapan,Kalimantan Timur,2019,15.582
+Kota Bontang,Kalimantan Timur,2019,16.541
+Kota Samarinda,Kalimantan Timur,2019,18.453
+Kab. Penajam Paser Utara,Kalimantan Timur,2019,16.82
+Kab. Mahakam Ulu,Kalimantan Timur,2019,24.002
+Kab. Bolaang Mongondow,Sulawesi Utara,2019,11.541
+Kab. Minahasa,Sulawesi Utara,2019,11.333
+Kab. Sangihe,Sulawesi Utara,2019,11.313
+Kota Bitung,Sulawesi Utara,2019,10.187
+Kota Manado,Sulawesi Utara,2019,10.416
+Kab. Kepulauan Talaud,Sulawesi Utara,2019,13.131
+Kab. Minahasa Selatan,Sulawesi Utara,2019,10.759
+Kota Tomohon,Sulawesi Utara,2019,12.04
+Kab. Minahasa Utara,Sulawesi Utara,2019,10.203
+Kab. Kep. Siau Tagulandang Biaro,Sulawesi Utara,2019,10.517
+Kota Kotamobagu,Sulawesi Utara,2019,12.128
+Kab. Bolaang Mongondow Utara,Sulawesi Utara,2019,10.27
+Kab. Minahasa Tenggara,Sulawesi Utara,2019,11.079
+Kab. Bolaang Mongondow Timur,Sulawesi Utara,2019,11.782
+Kab. Bolaang Mongondow Selatan,Sulawesi Utara,2019,11.515
+Kab. Banggai,Sulawesi Tengah,2019,12.013
+Kab. Banggai Kepulauan,Sulawesi Tengah,2019,10.562
+Kab. Buol,Sulawesi Tengah,2019,12.035
+Kab. Toli-Toli,Sulawesi Tengah,2019,12.701
+Kab. Donggala,Sulawesi Tengah,2019,14.301
+Kab. Morowali,Sulawesi Tengah,2019,14.827
+Kab. Poso,Sulawesi Tengah,2019,16.524
+Kota Palu,Sulawesi Tengah,2019,18.095
+Kab. Parigi Moutong,Sulawesi Tengah,2019,14.632
+Kab. Tojo Una Una,Sulawesi Tengah,2019,14.532
+Kab. Sigi,Sulawesi Tengah,2019,18.764
+Kab. Banggai Laut,Sulawesi Tengah,2019,9.172
+Kab. Morowali Utara,Sulawesi Tengah,2019,15.392
+Kab. Bantaeng,Sulawesi Selatan,2019,13.877
+Kab. Barru,Sulawesi Selatan,2019,13.615
+Kab. Bone,Sulawesi Selatan,2019,13.25
+Kab. Bulukumba,Sulawesi Selatan,2019,12.91
+Kab. Enrekang,Sulawesi Selatan,2019,20.989
+Kab. Gowa,Sulawesi Selatan,2019,14.421
+Kab. Jeneponto,Sulawesi Selatan,2019,12.791
+Kab. Luwu,Sulawesi Selatan,2019,21.384
+Kab. Luwu Utara,Sulawesi Selatan,2019,20.612
+Kab. Maros,Sulawesi Selatan,2019,14.362
+Kab. Pangkajene Kepulauan,Sulawesi Selatan,2019,13.945
+Kota Palopo,Sulawesi Selatan,2019,23.347
+Kab. Luwu Timur,Sulawesi Selatan,2019,17.164
+Kab. Pinrang,Sulawesi Selatan,2019,19.149
+Kab. Sinjai,Sulawesi Selatan,2019,13.511
+Kab. Kepulauan Selayar,Sulawesi Selatan,2019,10.868
+Kab. Sidenreng Rappang,Sulawesi Selatan,2019,17.107
+Kab. Soppeng,Sulawesi Selatan,2019,14.278
+Kab. Takalar,Sulawesi Selatan,2019,13.781
+Kab. Tana Toraja,Sulawesi Selatan,2019,22.316
+Kab. Wajo,Sulawesi Selatan,2019,14.822
+Kota Pare-pare,Sulawesi Selatan,2019,13.527
+Kota Makassar,Sulawesi Selatan,2019,15.776
+Kab. Toraja Utara,Sulawesi Selatan,2019,23.779
+Kab. Buton,Sulawesi Tenggara,2019,9.823
+Kab. Konawe,Sulawesi Tenggara,2019,15.766
+Kab. Kolaka,Sulawesi Tenggara,2019,15.203
+Kab. Muna,Sulawesi Tenggara,2019,10.59
+Kota Kendari,Sulawesi Tenggara,2019,12.623
+Kota Bau-bau,Sulawesi Tenggara,2019,10.163
+Kab. Konawe Selatan,Sulawesi Tenggara,2019,12.492
+Kab. Bombana,Sulawesi Tenggara,2019,11.364
+Kab. Wakatobi,Sulawesi Tenggara,2019,8.205
+Kab. Kolaka Utara,Sulawesi Tenggara,2019,16.582
+Kab. Konawe Utara,Sulawesi Tenggara,2019,14.587
+Kab. Buton Utara,Sulawesi Tenggara,2019,9.867
+Kab. Konawe Kepulauan,Sulawesi Tenggara,2019,9.768
+Kab. Kolaka Timur,Sulawesi Tenggara,2019,16.181
+Kab. Muna Barat,Sulawesi Tenggara,2019,10.807
+Kab. Buton Tengah,Sulawesi Tenggara,2019,10.469
+Kab. Buton Selatan,Sulawesi Tenggara,2019,9.392
+Kab. Badung,Bali,2019,15.274
+Kab. Bangli,Bali,2019,15.777
+Kab. Buleleng,Bali,2019,17.129
+Kab. Gianyar,Bali,2019,15.812
+Kab. Jembrana,Bali,2019,18.13
+Kab. Karangasem,Bali,2019,14.657
+Kab. Klungkung,Bali,2019,13.049
+Kab. Tabanan,Bali,2019,17.053
+Kota Denpasar,Bali,2019,15.263
+Kab. Bima,Nusa Tenggara Barat,2019,11.568
+Kab. Dompu,Nusa Tenggara Barat,2019,12.242
+Kab. Lombok Barat,Nusa Tenggara Barat,2019,15.029
+Kab. Lombok Tengah,Nusa Tenggara Barat,2019,15.095
+Kab. Lombok Timur,Nusa Tenggara Barat,2019,14.855
+Kab. Sumbawa,Nusa Tenggara Barat,2019,11.571
+Kota Mataram,Nusa Tenggara Barat,2019,18.27
+Kota Bima,Nusa Tenggara Barat,2019,11.783
+Kab. Sumbawa Barat,Nusa Tenggara Barat,2019,11.882
+Kab. Lombok Utara,Nusa Tenggara Barat,2019,16.928
+Kab. Alor,Nusa Tenggara Timur,2019,11.864
+Kab. Belu,Nusa Tenggara Timur,2019,12.004
+Kab. Ende,Nusa Tenggara Timur,2019,12.304
+Kab. Flores Timur,Nusa Tenggara Timur,2019,12.38
+Kab. Kupang,Nusa Tenggara Timur,2019,10.78
+Kab. Lembata,Nusa Tenggara Timur,2019,12.062
+Kab. Manggarai,Nusa Tenggara Timur,2019,14.371
+Kab. Ngada,Nusa Tenggara Timur,2019,12.716
+Kab. Sikka,Nusa Tenggara Timur,2019,11.715
+Kab. Sumba Barat,Nusa Tenggara Timur,2019,11.146
+Kab. Sumba Timur,Nusa Tenggara Timur,2019,9.724
+Kab. Timor Tengah Selatan,Nusa Tenggara Timur,2019,10.952
+Kab. Timor Tengah Utara,Nusa Tenggara Timur,2019,11.751
+Kota Kupang,Nusa Tenggara Timur,2019,10.906
+Kab. Rote Ndao,Nusa Tenggara Timur,2019,9.416
+Kab. Manggarai Barat,Nusa Tenggara Timur,2019,12.99
+Kab. Nagekeo,Nusa Tenggara Timur,2019,12.201
+Kab. Sumba Barat Daya,Nusa Tenggara Timur,2019,11.004
+Kab. Sumba Tengah,Nusa Tenggara Timur,2019,10.313
+Kab. Manggarai Timur,Nusa Tenggara Timur,2019,13.962
+Kab. Sabu Raijua,Nusa Tenggara Timur,2019,9.605
+Kab. Malaka,Nusa Tenggara Timur,2019,10.822
+Kab. Kepulauan Tanimbar,Maluku,2019,7.511
+Kab. Maluku Tengah,Maluku,2019,11.666
+Kab. Maluku Tenggara,Maluku,2019,8.252
+Kab. Buru,Maluku,2019,11.046
+Kota Ambon,Maluku,2019,9.847
+Kab. Seram Bagian Barat,Maluku,2019,11.051
+Kab. Seram Bagian Timur,Maluku,2019,10.587
+Kab. Kepulauan Aru,Maluku,2019,10.171
+Kota Tual,Maluku,2019,8.17
+Kab. Maluku Barat Daya,Maluku,2019,9.139
+Kab. Buru Selatan,Maluku,2019,11.438
+Kab. Biak Numfor,Papua,2019,9.732
+Kab. Jayapura,Papua,2019,15.532
+Kab. Jayawijaya,Papua,2019,20.802
+Kab. Merauke,Papua,2019,12.753
+Kab. Mimika,Papua,2019,15.551
+Kab. Nabire,Papua,2019,15.52
+Kab. Paniai,Papua,2019,20.058
+Kab. Puncak Jaya,Papua,2019,17.759
+Kab. Kepulauan Yapen,Papua,2019,11.548
+Kota Jayapura,Papua,2019,13.168
+Kab. Sarmi,Papua,2019,14.112
+Kab. Keerom,Papua,2019,16.79
+Kab. Yahukimo,Papua,2019,19.257
+Kab. Pegunungan Bintang,Papua,2019,19.083
+Kab. Tolikara,Papua,2019,18.962
+Kab. Boven Digoel,Papua,2019,15.466
+Kab. Mappi,Papua,2019,13.758
+Kab. Asmat,Papua,2019,14.715
+Kab. Waropen,Papua,2019,14.808
+Kab. Supiori,Papua,2019,9.52
+Kab. Mamberamo Raya,Papua,2019,15.025
+Kab. Mamberamo Tengah,Papua,2019,19.295
+Kab. Yalimo,Papua,2019,20.008
+Kab. Lanny Jaya,Papua,2019,21.617
+Kab. Nduga,Papua,2019,17.263
+Kab. Dogiyai,Papua,2019,17.275
+Kab. Puncak,Papua,2019,18.613
+Kab. Intan Jaya,Papua,2019,19.0
+Kab. Deiyai,Papua,2019,17.657
+Kab. Halmahera Tengah,Maluku Utara,2019,11.049
+Kota Ternate,Maluku Utara,2019,10.831
+Kab. Halmahera Barat,Maluku Utara,2019,11.383
+Kab. Halmahera Timur,Maluku Utara,2019,12.033
+Kab. Halmahera Selatan,Maluku Utara,2019,10.325
+Kab. Halmahera Utara,Maluku Utara,2019,11.953
+Kab. Kepulauan Sula,Maluku Utara,2019,9.416
+Kota Tidore Kepulauan,Maluku Utara,2019,11.305
+Kab. Pulau Morotai,Maluku Utara,2019,12.09
+Kab. Pulau Taliabu,Maluku Utara,2019,9.101
+Kab. Lebak,Banten,2019,22.154
+Kab. Pandeglang,Banten,2019,17.407
+Kab. Serang,Banten,2019,26.206
+Kab. Tangerang,Banten,2019,32.49
+Kota Cilegon,Banten,2019,23.659
+Kota Tangerang,Banten,2019,42.214
+Kota Serang,Banten,2019,26.628
+Kota Tangerang Selatan,Banten,2019,39.876
+Kab. Bangka,Bangka Belitung,2019,17.413
+Kab. Belitung,Bangka Belitung,2019,14.272
+Kota Pangkal Pinang,Bangka Belitung,2019,17.704
+Kab. Bangka Selatan,Bangka Belitung,2019,16.99
+Kab. Bangka Tengah,Bangka Belitung,2019,17.044
+Kab. Bangka Barat,Bangka Belitung,2019,18.396
+Kab. Belitung Timur,Bangka Belitung,2019,14.199
+Kab. Boalemo,Gorontalo,2019,9.912
+Kab. Gorontalo,Gorontalo,2019,9.862
+Kota Gorontalo,Gorontalo,2019,10.982
+Kab. Pohuwato,Gorontalo,2019,11.619
+Kab. Bone Bolango,Gorontalo,2019,10.752
+Kab. Gorontalo Utara,Gorontalo,2019,9.957
+Kab. Natuna,Kepulauan Riau,2019,22.229
+Kab. Kepulauan Anambas,Kepulauan Riau,2019,16.496
+Kab. Karimun,Kepulauan Riau,2019,19.313
+Kota Batam,Kepulauan Riau,2019,17.993
+Kota Tanjung Pinang,Kepulauan Riau,2019,16.793
+Kab. Lingga,Kepulauan Riau,2019,19.204
+Kab. Bintan,Kepulauan Riau,2019,16.525
+Kab. Fak Fak,Papua Barat,2019,13.103
+Kab. Manokwari,Papua Barat,2019,12.168
+Kab. Sorong,Papua Barat,2019,11.593
+Kota Sorong,Papua Barat,2019,10.816
+Kab. Raja Ampat,Papua Barat,2019,10.098
+Kab. Sorong Selatan,Papua Barat,2019,12.99
+Kab. Teluk Bintuni,Papua Barat,2019,14.853
+Kab. Teluk Wondama,Papua Barat,2019,14.335
+Kab. Kaimana,Papua Barat,2019,14.087
+Kab. Maybrat,Papua Barat,2019,15.124
+Kab. Tambrauw,Papua Barat,2019,15.057
+Kab. Manokwari Selatan,Papua Barat,2019,14.459
+Kab. Pegunungan Arfak,Papua Barat,2019,15.023
+Kab. Majene,Sulawesi Barat,2019,16.124
+Kab. Mamuju,Sulawesi Barat,2019,17.929
+Kab. Polewali Mandar,Sulawesi Barat,2019,18.379
+Kab. Mamasa,Sulawesi Barat,2019,19.841
+Kab. Pasangkayu,Sulawesi Barat,2019,16.472
+Kab. Mamuju Tengah,Sulawesi Barat,2019,17.503
+Kab. Bulungan,Kalimantan Utara,2019,17.127
+Kab. Malinau,Kalimantan Utara,2019,17.105
+Kab. Nunukan,Kalimantan Utara,2019,13.592
+Kota Tarakan,Kalimantan Utara,2019,16.495
+Kab. Tana Tidung,Kalimantan Utara,2019,15.498
